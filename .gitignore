@@ -1,0 +1,7 @@
+# build output
+build/
+build-modern/
+*.apk
+*.idsig
+# signing key (build.ps1 creates a new debug key when it is missing)
+*.keystore
