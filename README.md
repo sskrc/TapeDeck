@@ -8,9 +8,9 @@
 |:---:|:---:|:---:|
 | <img src="docs/screenshots/deck-normal.png" width="250"> | <img src="docs/screenshots/deck-high.png" width="250"> | <img src="docs/screenshots/deck-metal.png" width="250"> |
 
-| テープなし | ラック（YouTube 検索） |
-|:---:|:---:|
-| <img src="docs/screenshots/deck-empty.png" width="250"> | <img src="docs/screenshots/rack-youtube.png" width="250"> |
+| ラック（YouTube 検索） |
+|:---:|
+| <img src="docs/screenshots/rack-youtube.png" width="250"> |
 
 ※ Android 10 以降向けビルド（Nubia Z80 Ultra / Android 16）で撮影。
 
