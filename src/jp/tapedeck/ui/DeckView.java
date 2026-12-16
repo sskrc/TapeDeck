@@ -250,7 +250,7 @@ public final class DeckView extends View {
         tp.setTextSize(6.5f);
         tp.setColor(0xff4a4d52);
         c.drawText("STEREO CASSETTE DECK  TD-416", 96, 23, tp);
-        c.drawText("3-HEAD · DOLBY B/C NR · AUTO TAPE SELECT", 96, 31, tp);
+        c.drawText("2-HEAD · DOLBY B/C NR · AUTO TAPE SELECT", 96, 31, tp);
         c.restore();
         // bay recess
         enter(c, S_BAY);
